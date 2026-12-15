@@ -7,8 +7,7 @@ void ft_print(void){
 
 
 void ft_print_more(int number){
-    wgile (number > 0)
-    {
+    while (number > 0){
         ft_print();
         number--;
     }
