@@ -8,3 +8,4 @@ int ft_cumulative(int number){
     } 
     return calcul;
 }
+ 

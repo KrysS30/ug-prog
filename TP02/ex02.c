@@ -5,3 +5,4 @@ int ft_is_even(int number){
     else
         return 0;   
 }
+ 

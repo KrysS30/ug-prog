@@ -8,9 +8,4 @@ void ft_print_even_odd(int start, int end){
         }
     }
 }
-int main(void){
-    int start = 5;
-    int end = 5;
-    ft_print_even_odd(start, end);
-    return 0;
-}
+ 

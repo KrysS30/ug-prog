@@ -13,10 +13,6 @@ void ft_print_more(int number){
         i++;
     }
 }
-int main(void){
-    int number = 3;
-     ft_print_more(number); 
-     return 0;  
-}
+
 
  
