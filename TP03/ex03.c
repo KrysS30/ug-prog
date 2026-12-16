@@ -18,13 +18,14 @@ void	ft_triangle_v2(int number)
 	line = 0;
 	while (line <= number)
 	{
+		if (line > 0)
+			write(1, "\n", 1);
 		i = 0;
 		while (i <= line)
 		{
 			ft_putnbr(i);
 			i++;
 		}
-		write(1, "\n", 1);
 		line++;
 	}
 }

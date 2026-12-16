@@ -21,6 +21,4 @@ void	ft_print_even_numbers_in_range(int start, int end)
 		first = 0;
 		i = i + step;
 	}
-	if (first == 0)
-		printf("\n");
 }
